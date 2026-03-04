@@ -491,7 +491,7 @@ __metadata:
     "@bull-board/api": "npm:6.15.0"
     "@bull-board/ui": "npm:6.15.0"
     "@cloudflare/workers-types": "npm:^4.20250904.0"
-    "@hono/node-server": "npm:^1.19.1"
+    "@hono/node-server": "npm:^1.19.10"
     ejs: "npm:^3.1.10"
     hono: "npm:^4.10.3"
   peerDependencies:
@@ -1312,12 +1312,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hono/node-server@npm:^1.19.1":
-  version: 1.19.1
-  resolution: "@hono/node-server@npm:1.19.1"
+"@hono/node-server@npm:^1.19.10":
+  version: 1.19.10
+  resolution: "@hono/node-server@npm:1.19.10"
   peerDependencies:
     hono: ^4
-  checksum: 10c0/83457ebb15b0d04644c334dbd30036cfbcf3019164c29d8f4b67f070735c6cd21c7d1713e7db47f658530e0bf3c5583434fba03b0bc4dd6b26fc2c2fdf4ea1e5
+  checksum: 10c0/ec70c3bbd2930aa82477e682253acaf978f9d13c4172074111526a99ea882eb915856f5143346cc8e8b40d88748cd15a739a06300d9d97955bd9ba2740b9ea39
   languageName: node
   linkType: hard
 
