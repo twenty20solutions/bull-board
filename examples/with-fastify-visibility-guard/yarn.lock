@@ -6,46 +6,46 @@ __metadata:
   cacheKey: 10c0
 
 "@bull-board/api@file:../../packages/api::locator=bull-board-with-fastify-visibility-guard%40workspace%3A.":
-  version: 6.14.2
-  resolution: "@bull-board/api@file:../../packages/api#../../packages/api::hash=9844c0&locator=bull-board-with-fastify-visibility-guard%40workspace%3A."
+  version: 6.15.0
+  resolution: "@bull-board/api@file:../../packages/api#../../packages/api::hash=b863ee&locator=bull-board-with-fastify-visibility-guard%40workspace%3A."
   dependencies:
     redis-info: "npm:^3.1.0"
   peerDependencies:
-    "@bull-board/ui": 6.14.2
-  checksum: 10c0/a9b2109185e2e3ed22bc46f1b2d618545dc7d6c5e9b5c4544dbfc64ea5288baa22d571f2f9de068a566a24bec886c27565ffcfebbad2facfe220d91b0b93919e
+    "@bull-board/ui": 6.15.0
+  checksum: 10c0/85e0ee4b48871a94e1f807bb2f413c616d0472caddc60e6ba871d35d38fea4186f553a639a25fb55c69c2c3e6cd8ec89d21653af4655280c79b711f761878c27
   languageName: node
   linkType: hard
 
-"@bull-board/api@npm:6.14.2":
-  version: 6.14.2
-  resolution: "@bull-board/api@npm:6.14.2"
+"@bull-board/api@npm:6.15.0":
+  version: 6.15.0
+  resolution: "@bull-board/api@npm:6.15.0"
   dependencies:
     redis-info: "npm:^3.1.0"
   peerDependencies:
-    "@bull-board/ui": 6.14.2
-  checksum: 10c0/430360147df304c30e62aa50cd42fcef2f377fcd809d229d7f14e77e6ad240b88c88c0295ef55fabd149360177127fe8424deb6c257fc0ebca991d499f6bf43a
+    "@bull-board/ui": 6.15.0
+  checksum: 10c0/458bad6406be4c9a7d773cad82c186eeb59c32301b32176dc5732e56eee8941a6fb96a2585557d6a0932896411430b3b68e5f11e21fb4a6307d9a1ac384cad32
   languageName: node
   linkType: hard
 
 "@bull-board/fastify@file:../../packages/fastify::locator=bull-board-with-fastify-visibility-guard%40workspace%3A.":
-  version: 6.14.2
-  resolution: "@bull-board/fastify@file:../../packages/fastify#../../packages/fastify::hash=f3c01d&locator=bull-board-with-fastify-visibility-guard%40workspace%3A."
+  version: 6.15.0
+  resolution: "@bull-board/fastify@file:../../packages/fastify#../../packages/fastify::hash=9d87ea&locator=bull-board-with-fastify-visibility-guard%40workspace%3A."
   dependencies:
-    "@bull-board/api": "npm:6.14.2"
-    "@bull-board/ui": "npm:6.14.2"
+    "@bull-board/api": "npm:6.15.0"
+    "@bull-board/ui": "npm:6.15.0"
     "@fastify/static": "npm:^8.2.0"
     "@fastify/view": "npm:^11.1.1"
     ejs: "npm:^3.1.10"
-  checksum: 10c0/2eeb76aa78fdc09b7ac3c96e84df20db335720c6b739e72ec56bc2bcb9eb78788f0c54377ccdc2371fe28045e9f672d3a06bf644da91c9379e0466a25879baac
+  checksum: 10c0/c52b53fe3c28fcd99573134682113e08c132441cef8c87fd2089d5aab320ebc5a6c111febce48f0260433c7bf2d83ac57ad1463f25414e028914ed5c0f1c910e
   languageName: node
   linkType: hard
 
-"@bull-board/ui@npm:6.14.2":
-  version: 6.14.2
-  resolution: "@bull-board/ui@npm:6.14.2"
+"@bull-board/ui@npm:6.15.0":
+  version: 6.15.0
+  resolution: "@bull-board/ui@npm:6.15.0"
   dependencies:
-    "@bull-board/api": "npm:6.14.2"
-  checksum: 10c0/17faa2edc518a60b38d25ec92f68c7aee6d9a1bb441566cc9c3bbcd02701db4b808c72c444d93f36fb191e76dc764a959b5437e052ded6b67a8a8fbe7045c375
+    "@bull-board/api": "npm:6.15.0"
+  checksum: 10c0/70f0b40b1d1cf75d17069a78c64623347ed69c33351f35547a836e3dfd349074e17c5284868ccf465a9f92d74e12c3d5a3f5d66dd50e1273386abcf05dd5118f
   languageName: node
   linkType: hard
 
@@ -1690,9 +1690,9 @@ __metadata:
   linkType: hard
 
 "picomatch@npm:^2.0.4, picomatch@npm:^2.2.1":
-  version: 2.3.0
-  resolution: "picomatch@npm:2.3.0"
-  checksum: 10c0/a65bde78212368e16afb82429a0ea033d20a836270446acb53ec6e31d939bccf1213f788bc49361f7aff47b67c1fb74d898f99964f67f26ca07a3cd815ddbcbb
+  version: 2.3.2
+  resolution: "picomatch@npm:2.3.2"
+  checksum: 10c0/a554d1709e59be97d1acb9eaedbbc700a5c03dbd4579807baed95100b00420bc729335440ef15004ae2378984e2487a7c1cebd743cfdb72b6fa9ab69223c0d61
   languageName: node
   linkType: hard
 
